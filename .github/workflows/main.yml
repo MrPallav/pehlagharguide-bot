@@ -21,4 +21,5 @@ jobs:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
-        run: python daily_phone_brief.py
+        run: python .github/workflows/daily_phone_brief.py
+
